@@ -11,13 +11,7 @@ We'll work through this together in class, in pairs, about 20 minutes. Everythin
 
 ## Setup (to recreate this on your own)
 
-```bash
-python3 -m venv ~/scalesim-env                  # tested on Python 3.12
-source ~/scalesim-env/bin/activate
-pip install scalesim==3.0.0 numpy==2.3.5        # SCALE-Sim 3.0.0 breaks on numpy 2.4+
-```
-
-If the install or a run fails, install Python 3.12 and create the venv with `python3.12 -m venv ~/scalesim-env` instead. Python 3.10 won't work: numpy 2.3.5 doesn't support it.
+Install SCALE-Sim with setup part 3A (SCALE-Sim), then activate that environment.
 
 | Command | What it gives you | Time |
 |---|---|---|

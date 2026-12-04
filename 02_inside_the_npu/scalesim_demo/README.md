@@ -4,19 +4,9 @@ Using [SCALE-Sim](https://github.com/scalesim-project/SCALE-Sim) to answer what-
 
 `featured_layer.py` is a smaller check: it predicts one layer's cycles by hand and compares with SCALE-Sim. The layer is `conv2` of a smaller CNN: a 3×3, stride-2 convolution, 16 → 32 channels, 32×32 → 16×16. As a matrix multiply it is M = 256 (output pixels), N = 32 (output channels), K = 144 (3 × 3 × 16, one dot product). The array is 16×16. For each dataflow (weight-, output- and input-stationary), the formula counts the passes ("folds") the array needs and the cycles per pass, and SCALE-Sim's cycle count should match it exactly.
 
-## Prerequisites and install
+## Prerequisites
 
-- Python: tested on 3.12
-- `scalesim==3.0.0` and `numpy==2.3.5`. SCALE-Sim 3.0.0 fails with numpy 2.4 or later ("only 0-dimensional arrays can be converted to Python scalars"), so use a fresh venv:
-
-```bash
-python3 -m venv ~/scalesim-env              # tested on Python 3.12
-source ~/scalesim-env/bin/activate
-pip install scalesim==3.0.0 numpy==2.3.5
-```
-
-- If the install or a run fails, install Python 3.12 and create the venv with `python3.12 -m venv ~/scalesim-env` instead. Python 3.10 won't work: numpy 2.3.5 doesn't support it.
-
+- Setup part 3A (SCALE-Sim): `scalesim==3.0.0` and `numpy==2.3.5` on Python 3.12. Activate that environment before running the scripts. SCALE-Sim 3.0.0 fails with numpy 2.4 or later ("only 0-dimensional arrays can be converted to Python scalars").
 - `mapping_recipe.py` needs only the Python standard library.
 
 ## Files
